@@ -2,24 +2,24 @@
 
 ## Status labels for issues
 
-* `0 - Backlog`: The issue is approved. 
+* `0 - Backlog`: The issue is approved and ready to be worked on. 
 * `1 - Ready`:   The issue is assigned.
-* `2 - Working`: The issue is being worked.
+* `2 - Working`: The issue is being worked on.
 * `3 - Done`:    The issue is fixed and tested.
 
 Issues which don't have a status label are not triaged.
 
 ## Other labels for issues
 
-* `bug` - the issue describes a product defect.
-* `c#` - the issue is specific to C# language services.
-* `dev` - the issue need to be fixed on `dev` branch.
-* `duplicate` - the issue is duplicate to another one. 
-* `enhancement` - the issue describes an improvement to the existing feature.
-* `feature request` - the issue describes a new feature, which requires extensive design and test.
-* `help wanted` - the issue is triaged but need volunteer.
-* `infrastures` - the issue is specific to build scripts, build server and test infrastructures.
+* `bug` - The issue describes a product defect.
+* `c#` - The issue is specific to C# language services.
+* `dev` - The issue need to be fixed in the `dev` branch.
+* `duplicate` - The issue is duplicate of another one. 
+* `enhancement` - The issue describes an improvement to an existing feature.
+* `feature request` - The issue describes a new feature, which requires extensive design and testing.
+* `help wanted` - The issue is triaged and is ready to be worked on by anyone.
+* `infrastures` - The issue is specific to build scripts, build server and the test infrastructures.
 
 ## Labels for pull request
 
-* `do not merge` - the PR is for demonstration only or not ready to be merged.
+* `do not merge` - The PR is for demonstration purposes only and/or is not yet ready to be merged.
