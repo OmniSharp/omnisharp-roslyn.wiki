@@ -1,6 +1,6 @@
 Welcome to the omnisharp-roslyn wiki! 
 
-[We have a slack room. Get an invitation.](https://goo.gl/Ovnqr1/)
+[We have a slack room. Get an invitation.](https://goo.gl/Ovnqr1)
 
 ### Engineering
 
