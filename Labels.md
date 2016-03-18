@@ -23,3 +23,6 @@ Issues which don't have a status label are not triaged.
 ## Labels for pull request
 
 * [do not merge](https://github.com/OmniSharp/omnisharp-roslyn/labels/do%20not%20merge) - The PR is for demonstration purposes only and/or is not yet ready to be merged.
+
+## Untriaged Issues 
+* [Untriaged/Open issues with no labels](https://github.com/OmniSharp/omnisharp-roslyn/issues?q=is%3Aopen+is%3Aissue+no%3Alabel).
