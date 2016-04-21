@@ -1,7 +1,7 @@
 ## Scenario Enhancement: Restore -> Build -> Test -> Debug (RBTD)
 
 **Restore**
-*Restore scenario is supported today in OmniSharp. When it is enabled, a project is restored automatically when unresolved dependencies is found. However the experience is not perfect today. Frequent and duplicate restore happens especially to large project. Restore is commonly expensive given the network and disk operations. In addition the frequent restore make UI very noisy in VS Code. *
+_Restore scenario is supported today in OmniSharp. When it is enabled, a project is restored automatically when unresolved dependencies is found. However the experience is not perfect today. Frequent and duplicate restore happens especially to large project. Restore is commonly expensive given the network and disk operations. In addition the frequent restore make UI very noisy in VS Code._
 * Avoid duplicate restore. The work can be done together with _Restore throttle_ after `dotnet-projectmodel-server` integration.
 * Restore throttle. The idea is to put restore request in a queue to slow down the operations. During the process duplicate requests can be combined and operation can be arranged in proper order based on it's dependency graph. Plus throttle to smooth the process.
 * Progress indicator - provide endpoint to indicate the restore process to enable progress UI represent in editor.
