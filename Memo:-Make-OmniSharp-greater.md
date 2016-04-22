@@ -45,6 +45,9 @@ For example, the OmniSharp can provide the concept of current project. With that
 * Integrate with debugger, together with build and test enhancement support out of command line break into test and debug scenario.
 * Add endpoint to provider debugger launch information to editor.
 
+**Issues**
+https://github.com/OmniSharp/omnisharp-vscode/issues/205
+
 ## Engineering
 
 There are a few things to do to improve the engineering experience
