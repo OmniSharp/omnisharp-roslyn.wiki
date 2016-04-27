@@ -16,7 +16,7 @@
 5. The TSE starts a `dotnet test` in design time mode. (Full [dotnet test spec](https://github.com/dotnet/cli/blob/563f6497fd0842d150cd717a47089ba4e0944b19/src/dotnet/commands/dotnet-test/readme.md)) 
 6. The test runner is started and notifies TSE with the process id of the test process. After that it stops and waits for further command.
 7. The OmniSharp modify the `launch.json` to add configuration to attach to the runner.
-8. The OmniSharp starts the `coreclr-debugger` to attach to the test runner.
-9. The OmniSharp notifies the test runner to start test execution.
-10.The debugger will break into the code.
-
+8. [**External dependency**] The OmniSharp starts the `coreclr-debugger` to attach to the test runner.
+9. [**External dependency**] The debugger notifies the OmniSharp that it has attached to the test runner.
+10. The OmniSharp notifies the test runner to start test execution.
+11.The debugger will break into the code.
