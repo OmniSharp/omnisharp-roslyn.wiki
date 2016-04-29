@@ -14,9 +14,6 @@
 3. The test method is found. Then the TSI respond the editor with information of this test method.
 4. When user pick the "run and debug" option in the context menu, editor sends request to OmniSharp's test service execution (TSE) endpoint.
 5. The TSE starts a `dotnet test` in design time mode. (Full [dotnet test spec](https://github.com/dotnet/cli/blob/563f6497fd0842d150cd717a47089ba4e0944b19/src/dotnet/commands/dotnet-test/readme.md)) 
-6. The test runner is started and notifies TSE with the process id of the test process. After that it stops and waits for further command.
-7. The OmniSharp modify the `launch.json` to add configuration to attach to the runner.
-8. [**External dependency**] The OmniSharp starts the `coreclr-debugger` to attach to the test runner.
-9. [**External dependency**] The debugger notifies the OmniSharp that it has attached to the test runner.
-10. The OmniSharp notifies the test runner to start test execution.
-11.The debugger will break into the code.
+6. The `dotnet test` command build test project and returns process start information for `test runner` to OmniSharp.
+7. The OmniSharp call debugger API to start the test runner with the process start information. (External dependency: https://github.com/Microsoft/vscode/issues/5925.)
+8.The debugger starts the test and stop at the break point.
