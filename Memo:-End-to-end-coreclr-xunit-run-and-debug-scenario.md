@@ -16,4 +16,5 @@
 5. The TSE starts a `dotnet test` in design time mode. (Full [dotnet test spec](https://github.com/dotnet/cli/blob/563f6497fd0842d150cd717a47089ba4e0944b19/src/dotnet/commands/dotnet-test/readme.md)) 
 6. The `dotnet test` command build test project and returns process start information for `test runner` to OmniSharp.
 7. The OmniSharp call debugger API to start the test runner with the process start information. (External dependency: https://github.com/Microsoft/vscode/issues/5925.)
-8.The debugger starts the test and stop at the break point.
+8. The debugger starts the test and stop at the break point.
+
