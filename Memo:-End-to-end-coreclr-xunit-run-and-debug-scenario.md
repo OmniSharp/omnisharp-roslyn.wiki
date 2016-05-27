@@ -7,7 +7,7 @@
 5. Editor start build and run the chosen test method.
 6. Debugger break at the break point previously set.
 
-## Design (VS Code)
+## Design: test deubgging (VS Code)
 
 1. When user right click on a method, editor send request to OmniSharp for test service information.
 2. The test service information (TSI) endpoint (new) in OmniSharp query the roslyn workspace base on the given cursor location to determine if the position can locate a test.
