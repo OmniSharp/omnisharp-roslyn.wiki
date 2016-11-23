@@ -1,7 +1,13 @@
 From [Dustin Campbell](http://github.com/DustinCampbell) on slack.
 
-(I'll clean this up later and convert it to a proper write up. Just want to save the relevant bits in here first)
+(I'll clean this up later and convert it to a proper write up. Just want to save the relevant bits in here first).  
 
+> danwalmsley [10:08]  
+> do you guys know how I can tell visual studio to launch a process and immediately attach debugger?
+> 
+> danwalmsley [10:08]  
+> rather than me attaching when its already run past the code I need to debug?
+> 
 > dustinc [10:09]  
 > There are a lot of problems with that with the new MSBuild stuff on Windows
 > 
