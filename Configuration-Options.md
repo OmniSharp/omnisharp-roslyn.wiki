@@ -51,7 +51,7 @@ To override the default 'formattingOptions > tabSize` setting of `config.json` (
 OmniSharp.exe -s {folder path} {other arguments} formattingOptions:tabSize=2
 ```
 
-### omnisharp.json
+## omnisharp.json
 
 The highest order of precedence is given to `omnisharp.json` located in the folder which OmniSharp server is looking at. This doesn't need to be a full copy of `config.json` - it can contain only individual settings, and they will be merged into the settings provided by `config.json`, environment variables and command line args, and simply overwrite the matching ones.
 
