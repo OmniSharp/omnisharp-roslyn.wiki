@@ -37,7 +37,7 @@ Environment variables should be passed into the OmniSharp process as flattened J
 
 ### Example
 
-To override the default 'formattingOptions > tabSize` setting of `config.json` (4) with 2, you should set environment variable `formattingOptions:tabSize` with the value `2`.
+To override the default `formattingOptions > tabSize` setting of `config.json` (4) with 2, you should set environment variable `formattingOptions:tabSize` with the value `2`.
 
 ## Command line arguments
 
@@ -45,7 +45,7 @@ Command line arguments are parsed by OmniSharp after environment variables. Thei
 
 ### Example
 
-To override the default 'formattingOptions > tabSize` setting of `config.json` (4), or anything set by environment variables, with 2, you should launch OmniSharp with the following command:
+To override the default `formattingOptions > tabSize` setting of `config.json` (4), or anything set by environment variables, with 2, you should launch OmniSharp with the following command:
 
 ```
 OmniSharp.exe -s {folder path} {other arguments} formattingOptions:tabSize=2
@@ -57,7 +57,7 @@ The highest order of precedence is given to `omnisharp.json` located in the fold
 
 ### Example
 
-To override the default 'formattingOptions > tabSize` setting of `config.json` (4), or anything set by environment variables/command line args with 2, you should create the following `omnisharp.json` file in the folder of your project:
+To override the default `formattingOptions > tabSize` setting of `config.json` (4), or anything set by environment variables/command line args with 2, you should create the following `omnisharp.json` file in the folder of your project:
 
 ```
 {
