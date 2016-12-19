@@ -22,12 +22,14 @@ The configuration is stored in the [config.json](https://github.com/OmniSharp/om
 }
 ```
 
-It can then be overwritten at server startup using following order of precedence:
+At startup, OmniSharp obtains the configuration options using the following order:
 
  - the built-int `config.json`
  - environment variables
  - command line arguments
  - `omnisharp.json` file located in the working directory which OmniSharp has been pointed at
+
+Each of the configuration sources, can overwrite any of the settings set by the previous source.
 
 ## Environment variables
 
@@ -43,7 +45,7 @@ Command line arguments are parsed by OmniSharp after environment variables. Thei
 
 ### Example
 
-To override the default 'formattingOptions > tabSize` setting of `config.json` (4) with 2, you should launch OmniSharp with the following command:
+To override the default 'formattingOptions > tabSize` setting of `config.json` (4), or anything set by environment variables, with 2, you should launch OmniSharp with the following command:
 
 ```
 OmniSharp.exe -s {folder path} {other arguments} formattingOptions:tabSize=2
@@ -55,7 +57,7 @@ The highest order of precedence is given to `omnisharp.json` located in the fold
 
 ### Example
 
-To override the default 'formattingOptions > tabSize` setting of `config.json` (4) with 2, you should create the following `omnisharp.json` file in the folder of your project:
+To override the default 'formattingOptions > tabSize` setting of `config.json` (4), or anything set by environment variables/command line args with 2, you should create the following `omnisharp.json` file in the folder of your project:
 
 ```
 {
