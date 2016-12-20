@@ -24,7 +24,7 @@ The configuration is stored in the [config.json](https://github.com/OmniSharp/om
 
 At startup, OmniSharp obtains the configuration options using the following order:
 
- - the built-int `config.json`
+ - the built-in `config.json`
  - environment variables
  - command line arguments
  - `omnisharp.json` file located in the working directory which OmniSharp has been pointed at
