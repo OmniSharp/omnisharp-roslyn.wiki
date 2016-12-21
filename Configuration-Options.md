@@ -5,7 +5,7 @@ OmniSharp exposes a set of configuration options that can be used to modify the 
 
 The configuration is stored in the [config.json](https://github.com/OmniSharp/omnisharp-roslyn/blob/dev/src/OmniSharp/config.json) file and deployed together with OmniSharp.
 
-```
+```json
 {
     "dotnet": {
         "alias": "default",
@@ -59,7 +59,7 @@ The highest order of precedence is given to `omnisharp.json` located in the fold
 
 To override the default `formattingOptions > tabSize` setting of `config.json` (4), or anything set by environment variables/command line args with 2, you should create the following `omnisharp.json` file in the folder of your project:
 
-```
+```json
 {
     "formattingOptions": {
         "tabSize": 2
