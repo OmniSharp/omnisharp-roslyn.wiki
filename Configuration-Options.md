@@ -1,7 +1,7 @@
-OmniSharp exposes a set of configuration options that can be used to modify the behavior of the OmniSharp regarding:
+OmniSharp exposes a set of configuration options that can be used to modify the behavior of OmniSharp regarding:
 
- - how it treats `dotnet CLI` projects
- - code formatting options
+ - How it treats `dotnet CLI` projects
+ - Code formatting options
 
 The configuration is stored in the [config.json](https://github.com/OmniSharp/omnisharp-roslyn/blob/dev/src/OmniSharp/config.json) file and deployed together with OmniSharp.
 
@@ -24,10 +24,10 @@ The configuration is stored in the [config.json](https://github.com/OmniSharp/om
 
 At startup, OmniSharp obtains the configuration options using the following order:
 
- - the built-in `config.json`
- - environment variables
- - command line arguments
- - `omnisharp.json` file located in the working directory which OmniSharp has been pointed at
+ - The built-in `config.json`
+ - Environment variables
+ - Command line arguments
+ - An `omnisharp.json` file located in the working directory which OmniSharp has been pointed at
 
 Each of the configuration sources, can overwrite any of the settings set by the previous source.
 
