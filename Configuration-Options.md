@@ -1,9 +1,10 @@
 OmniSharp exposes a set of configuration options that can be used to modify the behavior of OmniSharp regarding:
 
- - How it treats `dotnet CLI` projects
- - Code formatting options
+ - project system options (`project.json` projects, MSBuild projects, CSX projects)
+ - code formatting options
+ - Roslyn extensions options
 
-The configuration is stored in the [config.json](https://github.com/OmniSharp/omnisharp-roslyn/blob/dev/src/OmniSharp/config.json) file and deployed together with OmniSharp.
+The **initial** configuration is stored in the [config.json](https://github.com/OmniSharp/omnisharp-roslyn/blob/dev/src/OmniSharp/config.json) file and deployed together with OmniSharp.
 
 ```json
 {
@@ -22,11 +23,12 @@ The configuration is stored in the [config.json](https://github.com/OmniSharp/om
 }
 ```
 
-At startup, OmniSharp obtains the configuration options using the following order:
+At startup, OmniSharp obtains the configuration options using the following (hierarchical) order:
 
  - The built-in `config.json`
  - Environment variables
  - Command line arguments
+ - An `omnisharp.json` file located in `%USERPROFILE%/.omnisharp/`
  - An `omnisharp.json` file located in the working directory which OmniSharp has been pointed at
 
 Each of the configuration sources, can overwrite any of the settings set by the previous source.
@@ -53,11 +55,11 @@ OmniSharp.exe -s {folder path} {other arguments} formattingOptions:tabSize=2
 
 ## Global omnisharp.json
 
-Next in order is a global `omnisharp.json` located at `%USERDATA%/.omnisharp/omnisharp.json`. This doesn't need to be a full copy of `config.json` - it can contain only individual settings, and they will be merged into the settings provided by `config.json`, environment variables and command line args, and simply overwrite the matching ones. Also, the file is not automatically created by OmniSharp - only the folder is. So if you can't find `omnisharp.json` inside `%USERDATA%/.omnisharp`, create it manually.
+Next in order is a global `omnisharp.json` located at `%USERPROFILE%/.omnisharp/omnisharp.json`. This doesn't need to be a full copy of `config.json` - it can contain only individual settings, and they will be merged into the settings provided by `config.json`, environment variables and command line args, and simply overwrite the matching ones. It's worth noting that,the file is not automatically created by OmniSharp - only its containing folder is. So if you can't find `omnisharp.json` inside `%USERPROFILE%/.omnisharp`, create it manually.
 
 ### Example
 
-To override the default `formattingOptions > tabSize` setting of `config.json` (4), or anything set by environment variables/command line args with 2, you should create the following `omnisharp.json` file at `%USERDATA%/.omnisharp/omnisharp.json`:
+To override the default `formattingOptions > tabSize` setting of `config.json` (4), or anything set by environment variables/command line args with 2, you should create the following `omnisharp.json` file at `%USERPROFILE%/.omnisharp/omnisharp.json`:
 
 ```json
 {
