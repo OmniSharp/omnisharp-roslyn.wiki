@@ -35,7 +35,7 @@ Each of the configuration sources, can overwrite any of the settings set by the 
 
 ## Environment variables
 
-Environment variables should be passed into the OmniSharp process as flattened JSON paths. Instead of `.`, `:` should be used as a delimiter. Environment variables should be prefixed with `OMNISHARP_`.
+Environment variables should be passed into the OmniSharp process as flattened JSON paths. Instead of `.`, `:` should be used as a delimiter. Environment variables **must be** prefixed with `OMNISHARP_`.
 
 ### Example
 
