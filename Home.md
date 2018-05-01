@@ -3,7 +3,7 @@ Welcome to the omnisharp-roslyn wiki!
 [We have a slack room. Get an invitation.](https://goo.gl/Ovnqr1)
 
 ### Configuration
-* [OmniSharp Configuration Options](Configuration Options)
+* [OmniSharp Configuration Options](https://github.com/OmniSharp/omnisharp-roslyn/wiki/Configuration-Options)
 
 ### Engineering
 
