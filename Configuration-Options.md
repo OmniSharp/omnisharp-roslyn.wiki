@@ -3,35 +3,167 @@ OmniSharp exposes a set of configuration options that can be used to modify the 
  - project system options (`project.json` projects, MSBuild projects, CSX projects)
  - code formatting options
  - Roslyn extensions options
-
-The **initial** configuration is stored in the [config.json](https://github.com/OmniSharp/omnisharp-roslyn/blob/dev/src/OmniSharp/config.json) file and deployed together with OmniSharp.
-
-```json
-{
-    "dotnet": {
-        "alias": "default",
-        "projects": "**/project.json",
-        "enablePackageRestore": true,
-        "packageRestoreTimeout": "180"
-    },
-    "formattingOptions": {
-        "newLine": "\n",
-        "useTabs": false,
-        "tabSize": 4,
-        "indentationSize": 4
-    }
-}
-```
+ - file options (used to explicitly define which folders and files OmniSharp should exclude from its scanning)
 
 At startup, OmniSharp obtains the configuration options using the following (hierarchical) order:
 
- - The built-in `config.json`
+ - its own hardcoded defaults
  - Environment variables
  - Command line arguments
  - An `omnisharp.json` file located in `%USERPROFILE%/.omnisharp/`
  - An `omnisharp.json` file located in the working directory which OmniSharp has been pointed at
 
 Each of the configuration sources, can overwrite any of the settings set by the previous source.
+
+# Configuration sections
+
+All the possible configuration options (with their default values) are defined below.
+
+## Project system options
+
+Each project system deals with different types of projects and can be disabled if you wish to only focus on specific features and don't need anything else.
+
+### MSBuild
+
+Used to configure MSBuild solutions and projects.
+
+```
+{
+  "msbuild": {
+     "enabled": true,
+     "ToolsVersion": null,
+     "VisualStudioVersion": null,
+     "Configuration": null,
+     "Platform": null,
+     "EnablePackageAutoRestore" : false,
+     "MSBuildExtensionsPath": null,
+     "TargetFrameworkRootPath" : null,
+     "MSBuildSDKsPath": null,
+     "RoslynTargetsPath" : null,
+     "CscToolPath": null,
+     "CscToolExe": null
+  }
+}
+```
+
+### DotNet
+
+Used to configure legacy `project.json`-based projects.
+
+```
+{
+  "dotnet": {
+     "enabled": true
+  }
+}
+```
+
+### Scripting
+
+Used to configure C# scripting (CSX files).
+
+```
+{
+  "script": {
+     "enabled": true,
+     "defaultTargetFramework": "net461",
+     "enableScriptNuGetReferences": false
+  }
+}
+```
+
+## Formatting options
+
+Used to control C# formatting.
+
+```
+{
+  "FormattingOptions": {
+    "NewLine": "\n",
+    "UseTabs": false,
+    "TabSize": 4,
+    "IndentationSize": 4,
+    "SpacingAfterMethodDeclarationName": false,
+    "SpaceWithinMethodDeclarationParenthesis": false,
+    "SpaceBetweenEmptyMethodDeclarationParentheses": false,
+    "SpaceAfterMethodCallName": false,
+    "SpaceWithinMethodCallParentheses": false,
+    "SpaceBetweenEmptyMethodCallParentheses": false,
+    "SpaceAfterControlFlowStatementKeyword": true,
+    "SpaceWithinExpressionParentheses": false,
+    "SpaceWithinCastParentheses": false,
+    "SpaceWithinOtherParentheses": false,
+    "SpaceAfterCast": false,
+    "SpacesIgnoreAroundVariableDeclaration": false,
+    "SpaceBeforeOpenSquareBracket": false,
+    "SpaceBetweenEmptySquareBrackets": false,
+    "SpaceWithinSquareBrackets": false,
+    "SpaceAfterColonInBaseTypeDeclaration": true,
+    "SpaceAfterComma": true,
+    "SpaceAfterDot": false,
+    "SpaceAfterSemicolonsInForStatement": true,
+    "SpaceBeforeColonInBaseTypeDeclaration": true,
+    "SpaceBeforeComma": false,
+    "SpaceBeforeDot": false,
+    "SpaceBeforeSemicolonsInForStatement": false,
+    "SpacingAroundBinaryOperator": "single",
+    "IndentBraces": false,
+    "IndentBlock": true,
+    "IndentSwitchSection": true,
+    "IndentSwitchCaseSection": true,
+    "LabelPositioning": "oneLess",
+    "WrappingPreserveSingleLine": true,
+    "WrappingKeepStatementsOnSingleLine": true,
+    "NewLinesForBracesInTypes": true,
+    "NewLinesForBracesInMethods": true,
+    "NewLinesForBracesInProperties": true,
+    "NewLinesForBracesInAccessors": true,
+    "NewLinesForBracesInAnonymousMethods": true,
+    "NewLinesForBracesInControlBlocks": true,
+    "NewLinesForBracesInAnonymousTypes": true,
+    "NewLinesForBracesInObjectCollectionArrayInitializers": true,
+    "NewLinesForBracesInLambdaExpressionBody": true,
+    "NewLineForElse": true,
+    "NewLineForCatch": true,
+    "NewLineForFinally": true,
+    "NewLineForMembersInObjectInit": true,
+    "NewLineForMembersInAnonymousTypes": true,
+    "NewLineForClausesInQuery": true
+  }
+}
+```
+
+## Roslyn extensions options
+
+Used to define code actions locations (refactorings) that OmniSharp should use ([i.e. Roslynator](https://github.com/JosefPihrt/Roslynator)).
+
+```
+{
+  "locationPaths": [
+     "//path_to/code_actions.dll"
+  ]
+}
+```
+
+## File options
+
+Used to define which directories and files should not be included in OmniSharp's file scanning/discovery process.
+
+```
+{
+  "fileOptions": {
+    "systemExcludeSearchPatterns": [
+      "**/node_modules/**/*",
+      "**/bin/**/*",
+      "**/obj/**/*",
+      "**/node_modules/**/*"
+    ],
+    "userExcludeSearchPatterns": []
+  }
+}
+```
+
+# Overriding the configuration
 
 ## Environment variables
 
