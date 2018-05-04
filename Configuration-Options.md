@@ -148,7 +148,7 @@ Used to define code actions locations (refactorings) that OmniSharp should use (
 
 ## File options
 
-Used to define which directories and files should not be included in OmniSharp's file scanning/discovery process.
+Used to define which directories and files should not be included in OmniSharp's file scanning/discovery process. Supports globbing patterns.
 
 ```
 {
@@ -163,6 +163,7 @@ Used to define which directories and files should not be included in OmniSharp's
   }
 }
 ```
+Technically you can use either of those to instruct OmniSharp to not use certain search paths. This is particularly useful when opening folders with lots of subfolders. The difference between `systemExcludeSearchPatterns` and `userExcludeSearchPatterns` is that the first would typically be used by tools such as VS Code to automatically share its exclusion settings with OmniSharp. The second one is recommended for manual editing.
 
 # Overriding the configuration
 
