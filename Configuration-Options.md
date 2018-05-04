@@ -53,7 +53,8 @@ Used to configure legacy `project.json`-based projects.
 ```
 {
   "dotnet": {
-     "enabled": true
+     "enabled": true,
+     "enablePackageRestore": false
   }
 }
 ```
