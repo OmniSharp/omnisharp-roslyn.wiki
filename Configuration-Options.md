@@ -25,7 +25,7 @@ Each project system deals with different types of projects and can be disabled i
 
 ### MSBuild
 
-Used to configure MSBuild solutions and projects.
+Used to configure MSBuild solutions and projects. Contains for example `Configuration`, in case you would want to force OmniSharp into a custom one.
 
 ```
 {
