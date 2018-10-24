@@ -173,7 +173,7 @@ Environment variables should be passed into the OmniSharp process as flattened J
 
 ### Example
 
-To override the default `formattingOptions > tabSize` setting of `config.json` (4) with 2, you should set environment variable `OMNISHARP_formattingOptions:tabSize` with the value `2`.
+To override the default `formattingOptions > tabSize` setting of 4 with 2, you should set environment variable `OMNISHARP_formattingOptions:tabSize` with the value `2`.
 
 ## Command line arguments
 
@@ -181,7 +181,7 @@ Command line arguments are parsed by OmniSharp after environment variables. Thei
 
 ### Example
 
-To override the default `formattingOptions > tabSize` setting of `config.json` (4), or anything set by environment variables, with 2, you should launch OmniSharp with the following command:
+To override the default `formattingOptions > tabSize` setting of 4, or anything set by environment variables, with 2, you should launch OmniSharp with the following command:
 
 ```
 OmniSharp.exe -s {folder path} {other arguments} formattingOptions:tabSize=2
@@ -189,11 +189,11 @@ OmniSharp.exe -s {folder path} {other arguments} formattingOptions:tabSize=2
 
 ## Global omnisharp.json
 
-Next in order is a global `omnisharp.json` located at `%USERPROFILE%/.omnisharp/omnisharp.json`. This doesn't need to be a full copy of `config.json` - it can contain only individual settings, and they will be merged into the settings provided by `config.json`, environment variables and command line args, and simply overwrite the matching ones. It's worth noting that,the file is not automatically created by OmniSharp - only its containing folder is. So if you can't find `omnisharp.json` inside `%USERPROFILE%/.omnisharp`, create it manually.
+Next in order is a global `omnisharp.json` located at `%USERPROFILE%/.omnisharp/omnisharp.json`. It can contain only individual settings, and they will be merged into the settings provided by out of the box by OmniSharp, environment variables and command line args, and simply overwrite the matching ones. It's worth noting that,the file is not automatically created by OmniSharp - only its containing folder is. So if you can't find `omnisharp.json` inside `%USERPROFILE%/.omnisharp`, create it manually.
 
 ### Example
 
-To override the default `formattingOptions > tabSize` setting of `config.json` (4), or anything set by environment variables/command line args with 2, you should create the following `omnisharp.json` file at `%USERPROFILE%/.omnisharp/omnisharp.json`:
+To override the default `formattingOptions > tabSize` setting of 4, or anything set by environment variables/command line args with 2, you should create the following `omnisharp.json` file at `%USERPROFILE%/.omnisharp/omnisharp.json`:
 
 ```json
 {
