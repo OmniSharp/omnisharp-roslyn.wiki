@@ -136,15 +136,18 @@ Used to control C# formatting.
 
 ## Roslyn extensions options
 
-Used to define code actions locations (refactorings) that OmniSharp should use ([i.e. Roslynator](https://github.com/JosefPihrt/Roslynator)).
+Used to define refactorings, code actions and analyzer locations that OmniSharp should use ([i.e. Roslynator](https://github.com/JosefPihrt/Roslynator)).
 
 ```
 {
+  "enableAnalyzersSupport": true,
   "locationPaths": [
      "//path_to/code_actions.dll"
   ]
 }
 ```
+
+If `EnableAnalyzersSupport` is not enabled only refactorings are available.
 
 ## File options
 
