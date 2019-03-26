@@ -41,7 +41,8 @@ Used to configure MSBuild solutions and projects. Contains for example `Configur
      "MSBuildSDKsPath": null,
      "RoslynTargetsPath" : null,
      "CscToolPath": null,
-     "CscToolExe": null
+     "CscToolExe": null,
+     "loadProjectsOnDemand": false
   }
 }
 ```
@@ -69,6 +70,19 @@ Used to configure C# scripting (CSX files).
      "enabled": true,
      "defaultTargetFramework": "net461",
      "enableScriptNuGetReferences": false
+  }
+}
+```
+
+### Cake
+
+Used to configure Cake (cake files).
+
+```
+{
+  "cake": {
+     "enabled": true,
+     "BakeryPath ": null
   }
 }
 ```
