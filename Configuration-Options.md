@@ -126,6 +126,7 @@ Used to control C# formatting.
     "IndentBlock": true,
     "IndentSwitchSection": true,
     "IndentSwitchCaseSection": true,
+	"IndentSwitchCaseSectionWhenBlock": true,
     "LabelPositioning": "oneLess",
     "WrappingPreserveSingleLine": true,
     "WrappingKeepStatementsOnSingleLine": true,
