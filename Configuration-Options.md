@@ -155,10 +155,12 @@ Used to define refactorings, code actions and analyzer locations that OmniSharp 
 
 ```
 {
-  "enableAnalyzersSupport": true,
-  "locationPaths": [
-     "//path_to/code_actions.dll"
-  ]
+  "RoslynExtensionsOptions": {
+    "enableAnalyzersSupport": true,
+    "locationPaths": [
+       "//path_to/code_actions.dll"
+    ]
+  }
 }
 ```
 
