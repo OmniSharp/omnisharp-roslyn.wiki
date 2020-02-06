@@ -179,11 +179,13 @@ Used to define which directories and files should not be included in OmniSharp's
       "**/obj/**/*",
       "**/node_modules/**/*"
     ],
-    "userExcludeSearchPatterns": []
+    "excludeSearchPatterns": []
   }
 }
 ```
-Technically you can use either of those to instruct OmniSharp to not use certain search paths. This is particularly useful when opening folders with lots of subfolders. The difference between `systemExcludeSearchPatterns` and `userExcludeSearchPatterns` is that the first would typically be used by tools such as VS Code to automatically share its exclusion settings with OmniSharp. The second one is recommended for manual editing.
+Technically you can use either of those to instruct OmniSharp to not use certain search paths. This is particularly useful when opening folders with lots of subfolders. The difference between `systemExcludeSearchPatterns` and `excludeSearchPatterns` is that the first would typically be used by tools such as VS Code to automatically share its exclusion settings with OmniSharp. The second one is recommended for manual editing.
+
+> Warning: this features allows disabling of **project file / solution file discovery not individual .cs files**. 
 
 # Overriding the configuration
 
