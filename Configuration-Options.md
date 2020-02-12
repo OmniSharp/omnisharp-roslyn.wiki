@@ -1,9 +1,9 @@
 OmniSharp exposes a set of configuration options that can be used to modify the behavior of OmniSharp regarding:
 
- - project system options (`project.json` projects, MSBuild projects, CSX projects)
+ - project system options (MSBuild projects, CSX projects, Cake)
  - code formatting options
  - Roslyn extensions options
- - file options (used to explicitly define which folders and files OmniSharp should exclude from its scanning)
+ - file options (used to explicitly define which folders OmniSharp should exclude from its scanning)
 
 At startup, OmniSharp obtains the configuration options using the following (hierarchical) order:
 
@@ -43,19 +43,6 @@ Used to configure MSBuild solutions and projects. Contains for example `Configur
      "CscToolPath": null,
      "CscToolExe": null,
      "loadProjectsOnDemand": false
-  }
-}
-```
-
-### DotNet
-
-Used to configure legacy `project.json`-based projects.
-
-```
-{
-  "dotnet": {
-     "enabled": true,
-     "enablePackageRestore": false
   }
 }
 ```
