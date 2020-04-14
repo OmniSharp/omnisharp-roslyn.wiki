@@ -81,6 +81,7 @@ Used to control C# formatting.
 ```
 {
   "FormattingOptions": {
+    "EnableEditorConfigSupport": false,
     "NewLine": "\n",
     "UseTabs": false,
     "TabSize": 4,
