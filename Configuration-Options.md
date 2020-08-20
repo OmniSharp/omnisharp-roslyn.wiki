@@ -139,11 +139,14 @@ Used to control C# formatting.
 
 ## Roslyn extensions options
 
-Used to define refactorings, code actions and analyzer locations that OmniSharp should use ([i.e. Roslynator](https://github.com/JosefPihrt/Roslynator)).
+Used to define refactorings, code actions, analyzer locations that OmniSharp should use ([i.e. Roslynator](https://github.com/JosefPihrt/Roslynator)), analysis timeout, decompilation support (via ILSpy) and unimported type completion in intellisense.
 
 ```
 {
   "RoslynExtensionsOptions": {
+    "documentAnalysisTimeoutMs": 10000,
+    "enableDecompilationSupport": true,
+    "enableImportCompletion": true,
     "enableAnalyzersSupport": true,
     "locationPaths": [
        "//path_to/code_actions.dll"
