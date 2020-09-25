@@ -25,7 +25,7 @@ Each project system deals with different types of projects and can be disabled i
 
 ### MSBuild
 
-Used to configure MSBuild solutions and projects. Contains for example `Configuration`, in case you would want to force OmniSharp into a custom one.
+Used to configure MSBuild solutions and projects. Below is an example `Configuration`, in case you would want to force OmniSharp into a custom one.
 
 ```
 {
@@ -42,7 +42,8 @@ Used to configure MSBuild solutions and projects. Contains for example `Configur
      "RoslynTargetsPath" : null,
      "CscToolPath": null,
      "CscToolExe": null,
-     "loadProjectsOnDemand": false
+     "loadProjectsOnDemand": false,
+     "GenerateBinaryLogs": false
   }
 }
 ```
@@ -114,7 +115,7 @@ Used to control C# formatting.
     "IndentBlock": true,
     "IndentSwitchSection": true,
     "IndentSwitchCaseSection": true,
-	"IndentSwitchCaseSectionWhenBlock": true,
+    "IndentSwitchCaseSectionWhenBlock": true,
     "LabelPositioning": "oneLess",
     "WrappingPreserveSingleLine": true,
     "WrappingKeepStatementsOnSingleLine": true,
