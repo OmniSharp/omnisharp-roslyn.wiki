@@ -70,7 +70,7 @@ Used to configure Cake (cake files).
 {
   "cake": {
      "enabled": true,
-     "BakeryPath ": null
+     "bakeryPath ": null
   }
 }
 ```
@@ -78,11 +78,13 @@ Used to configure Cake (cake files).
 ## Formatting options
 
 Used to control C# formatting.
+You can also enable `.editorconfig` support here and automatic sorting of using statements upon formatting. 
 
 ```
 {
   "FormattingOptions": {
-    "EnableEditorConfigSupport": false,
+    "enableEditorConfigSupport": false,
+    "organizeImports": false,
     "NewLine": "\n",
     "UseTabs": false,
     "TabSize": 4,
