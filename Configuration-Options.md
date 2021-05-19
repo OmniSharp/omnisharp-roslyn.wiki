@@ -83,8 +83,8 @@ You can also enable `.editorconfig` support here and automatic sorting of using 
 ```
 {
   "FormattingOptions": {
-    "enableEditorConfigSupport": false,
-    "organizeImports": false,
+    "EnableEditorConfigSupport": false,
+    "OrganizeImports": false,
     "NewLine": "\n",
     "UseTabs": false,
     "TabSize": 4,
