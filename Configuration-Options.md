@@ -170,8 +170,7 @@ Used to define which directories and files should be included in OmniSharp's __p
     "systemExcludeSearchPatterns": [
       "**/node_modules/**/*",
       "**/bin/**/*",
-      "**/obj/**/*",
-      "**/node_modules/**/*"
+      "**/obj/**/*"
     ],
     "excludeSearchPatterns": []
   }
