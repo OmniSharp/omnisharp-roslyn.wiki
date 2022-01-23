@@ -151,6 +151,7 @@ Used to define refactorings, code actions, analyzer locations that OmniSharp sho
     "enableDecompilationSupport": true,
     "enableImportCompletion": true,
     "enableAnalyzersSupport": true,
+    "diagnosticWorkersThreadCount": 8,
     "locationPaths": [
        "//path_to/code_actions.dll"
     ]
@@ -158,7 +159,9 @@ Used to define refactorings, code actions, analyzer locations that OmniSharp sho
 }
 ```
 
-If `EnableAnalyzersSupport` is not enabled only refactorings are available.
+If `EnableAnalyzersSupport` is not enabled only refactorings are available. 
+
+If you want to run the analyzers sequentially instead of in parallel - set `diagnosticWorkersThreadCount` to 1. If no value is given for the thread count 75% of the cores will be used (i.e. 12 cores on a 16 core machine).
 
 ## File options
 
