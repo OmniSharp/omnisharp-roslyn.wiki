@@ -147,7 +147,7 @@ Used to define refactorings, code actions, analyzer locations that OmniSharp sho
 ```
 {
   "RoslynExtensionsOptions": {
-    "documentAnalysisTimeoutMs": 10000,
+    "documentAnalysisTimeoutMs": 30000,
     "enableDecompilationSupport": true,
     "enableImportCompletion": true,
     "enableAnalyzersSupport": true,
