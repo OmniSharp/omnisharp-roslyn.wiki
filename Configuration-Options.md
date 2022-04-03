@@ -154,7 +154,21 @@ Used to define refactorings, code actions, analyzer locations that OmniSharp sho
     "diagnosticWorkersThreadCount": 8,
     "locationPaths": [
        "//path_to/code_actions.dll"
-    ]
+    ],
+    "inlayHintsOptions": {
+        "enableForParameters": true,
+        "forLiteralParameters": true,
+        "forIndexerParameters": true,
+        "forObjectCreationParameters": true,
+        "forOtherParameters": true,
+        "suppressForParametersThatDifferOnlyBySuffix": false,
+        "suppressForParametersThatMatchMethodIntent": false,
+        "suppressForParametersThatMatchArgumentName": false,
+        "enableForTypes": true,
+        "forImplicitVariableTypes": true,
+        "forLambdaParameterTypes": true,
+        "forImplicitObjectCreation": true
+    }
   }
 }
 ```
