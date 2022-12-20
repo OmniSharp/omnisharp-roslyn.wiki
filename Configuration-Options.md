@@ -75,6 +75,19 @@ Used to configure Cake (cake files).
 }
 ```
 
+## SDK Options
+
+You can use the config to force OmniSharp to use a specific dotnet SDK
+
+```
+{
+    "sdk": {
+        "path": "/usr/local/share/dotnet/sdk/6.0.403/",
+        "version": "6.0.403"
+    }
+}
+```
+
 ## Formatting options
 
 Used to control C# formatting.
