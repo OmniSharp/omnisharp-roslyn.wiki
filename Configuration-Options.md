@@ -222,6 +222,8 @@ Used to control behaviour of renaming.
 }
 ```
 
+For details you could check https://github.com/OmniSharp/omnisharp-roslyn/pull/1495.
+
 # Overriding the configuration
 
 ## Environment variables
