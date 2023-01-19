@@ -208,6 +208,20 @@ Used to define which directories and files should be included in OmniSharp's __p
 ```
 Technically you can use either of those to instruct OmniSharp to not use certain search paths. This is particularly useful when opening folders with lots of subfolders. The difference between `systemExcludeSearchPatterns` and `excludeSearchPatterns` is that the first would typically be used by tools such as VS Code to automatically share its exclusion settings with OmniSharp. The second one is recommended for manual editing.
 
+## Rename options
+
+Used to control behaviour of renaming. 
+
+```
+{
+  "RenameOptions": {
+    "RenameInComments": false,
+    "RenameOverloads": false,
+    "RenameInStrings": false
+ }
+}
+```
+
 # Overriding the configuration
 
 ## Environment variables
