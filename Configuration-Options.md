@@ -91,7 +91,7 @@ You can use the config to force OmniSharp to use a specific dotnet SDK
 ## Formatting options
 
 Used to control C# formatting.
-You can also enable `.editorconfig` support here and automatic sorting of using statements upon formatting. 
+You can also enable `.editorconfig` support here and automatic sorting of using statements upon formatting. We recommend keeping you [code style preferences in .editorconfig](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/code-style-rule-options) as that is also supported by the Roslyn compiler and other editors.
 
 ```
 {
