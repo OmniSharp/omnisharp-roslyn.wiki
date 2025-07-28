@@ -1,7 +1,7 @@
 OmniSharp exposes a set of configuration options that can be used to modify the behavior of OmniSharp regarding:
 
  - project system options (MSBuild projects, CSX projects, Cake)
- - code formatting options
+ - code formatting options (We recommend [using .editorconfig](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/code-style-rule-options) instead of omnisharp.json for you code style options)
  - Roslyn extensions options
  - file options (used to explicitly define which folders OmniSharp should exclude from its scanning)
 
